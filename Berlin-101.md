@@ -1,0 +1,1 @@
+First of all, enjoy your time in Berlin, this wiki is more focused on people who comes to Berlin and start living here
